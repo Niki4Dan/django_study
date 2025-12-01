@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>{% block title %} {% endblock title %}</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="all,follow" />
+
+    {% include "components/_style.html" %}
+
+    <!-- Favicon-->
+    <link
+      rel="shortcut icon"
+      href="https://d19m59y37dris4.cloudfront.net/boutique/2-0/img/favicon.937cfaa3.png"
+    />
+  </head>
+  <body>
+    <div class="page-holder">
+      <!-- navbar-->
+      {% include 'components/_navbar.html' %}
+
+
+        {% block main %}
+        {% endblock main %}
+      <!-- FOOTER -->
+      {% include 'components/_footer.html' %}
+
+      <!-- JavaScript files-->
+      {% include 'components/_javascript.html' %}
+
+      <!-- FontAwesome CSS - loading as last, so it doesn't block rendering-->
+      {% include 'components/_css.html' %}
+    </div>
+  </body>
+</html>

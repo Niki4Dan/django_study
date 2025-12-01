@@ -1,0 +1,14 @@
+<section class="py-5">
+    <header>
+      <p class="small text-muted small text-uppercase mb-1">Made the hard way</p>
+      <h2 class="h5 text-uppercase mb-4">Top trending products</h2>
+    </header>
+    <div class="row">
+      <!-- PRODUCT-->
+       {% for product in top_products %}
+      <div class="col-xl-3 col-lg-4 col-sm-6">
+        {% include 'shop/components/product_card.html' %}
+      </div>
+      {% endfor %}
+    </div>
+  </section>

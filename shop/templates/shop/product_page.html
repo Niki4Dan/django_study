@@ -1,0 +1,31 @@
+{% extends '_base.html' %}
+
+{% block title %}
+{{ title }}
+{% endblock title %}
+
+
+{% block main %}
+<main>
+    <section class="py-5">
+        <div class="container">
+          <div class="row mb-5">
+            <div class="col-lg-6">
+              <!-- PRODUCT SLIDER-->
+               {% include 'shop/components/product_slider.html' %}
+              
+            </div>
+            <!-- PRODUCT DETAILS-->
+             {% include 'shop/components/product_detail.html' %}
+            
+          </div>
+          <!-- DETAILS TABS-->
+           {% include 'shop/components/products_descriprion_tabs.html' %}
+         
+          <!-- RELATED PRODUCTS-->
+          {% include 'shop/components/related_products.html' %}
+         
+        </div>
+      </section>
+</main>
+{% endblock main %}
